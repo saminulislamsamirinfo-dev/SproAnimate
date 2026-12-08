@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spro Animate</string>
+    <string name="splash_tagline">অ্যানিমেশন ও ভিডিও বানান — সহজে, বাংলায়</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="offline_title">ইন্টারনেট নেই</string>
+    <string name="offline_text">Spro Animate চালাতে ইন্টারনেট লাগবে। সংযোগ চেক করে আবার চেষ্টা করুন।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="update_now">আপডেট করুন</string>
+    <string name="update_later">পরে করব</string>
+    <string name="install_now">ইনস্টল করুন</string>
+    <string name="update_mandatory">এই আপডেটটি জরুরি — আপডেট না করলে অ্যাপ চলবে না।</string>
+</resources>

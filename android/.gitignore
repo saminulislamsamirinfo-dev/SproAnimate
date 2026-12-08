@@ -1,0 +1,18 @@
+# Gradle / Android Studio
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Release signing — NEVER commit the keystore or its passwords.
+release/
+*.jks
+*.keystore
+keystore.properties
+
+# Built APKs (publish via release notes / version.json instead)
+app/build/
+*.apk
+*.aab
